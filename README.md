@@ -20,4 +20,4 @@ This is a responsive, multipage website built as the final assignment for the We
 2. Open `index.html` in any web browser.
 
 ## Live Link
-[Insert your Netlify or GitHub Pages link here]
+https://f1nal-project.netlify.app/
